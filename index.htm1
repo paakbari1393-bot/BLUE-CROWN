@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLUE CROWN</title><style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050914;
+    color: white;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    background: #080f20;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #087cff;
+}
+
+header h1 {
+    color: #168bff;
+    font-size: 38px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #087cff;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 10px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #0b1730;
+    padding: 17px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #168bff;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #07152d, #02050c);
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: #168bff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #168bff;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* FOOTBALL SLIDER */
+
+.slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.slider img {
+    width: 75%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 2px solid #168bff;
+    box-shadow: 0 0 20px #087cff55;
+}
+
+.slider button {
+    background: #087cff;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 22px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.slider button:hover {
+    background: #0054aa;
+}
+
+#counter {
+    color: #aaa;
+    margin-top: 18px;
+}
+
+/* GAMING AND TECHNOLOGY CARDS */
+
+.game-container,
+.tech-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.game-card,
+.tech-card {
+    width: 260px;
+    background: #0d1930;
+    border: 1px solid #087cff;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover,
+.tech-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #087cff;
+}
+
+.game-card img,
+.tech-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.game-card h3,
+.tech-card h3 {
+    color: #168bff;
+    padding: 18px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #080f20;
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    border-top: 1px solid #087cff;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .slider img {
+        height: 230px;
+    }
+
+    .game-card,
+    .tech-card {
+        width: 90%;
+    }
+
+}
+
+</style></head><body><!-- HEADER --><header>
+    <h1>BLUE CROWN</h1>
+    <p>THE KINGDOM OF POWER</p>
+</header><!-- NAVIGATION --><nav>
+    <a href="#home">خانه</a>
+    <a href="#football">فوتبال</a>
+    <a href="#gaming">گیمینگ</a>
+    <a href="#technology">تکنولوژی</a>
+</nav><!-- HOME --><div class="hero" id="home">
+    <h2>WELCOME TO BLUE CROWN</h2>
+    <p>دنیای فوتبال، بازی و تکنولوژی</p>
+</div><!-- FOOTBALL --><section id="football"><h2>⚽ FOOTBALL</h2>
+
+<div class="slider">
+
+    <button onclick="changeSlide(-1)">❮</button>
+
+    <img id="slide"
+    src="media/football1.jpg"
+    alt="Football">
+
+    <button onclick="changeSlide(1)">❯</button>
+
+</div>
+
+<p id="counter">1 / 5</p>
+
+</section><!-- GAMING --><section id="gaming"><h2>🎮 GAMING</h2>
+
+<div class="game-container">
+
+    <div class="game-card">
+        <img src="media/efootball.jpg" alt="eFootball">
+        <h3>eFootball</h3>
+    </div>
+
+    <div class="game-card">
+        <img src="media/callofduty.jpg" alt="Call of Duty">
+        <h3>Call of Duty</h3>
+    </div>
+
+    <div class="game-card">
+        <img src="media/fortnite.jpg" alt="Fortnite"<h3>Fortnite</h3>
+    </div>
+
+    <div class="game-card">
+        <img src="media/forza.jpg" alt="Forza Horizon 5">
+        <h3>Forza Horizon 5</h3>
+    </div>
+
+</div>
+
+</section><!-- TECHNOLOGY --><section id="technology"><h2>💻 TECHNOLOGY</h2>
+
+<div class="tech-container">
+
+    <div class="tech-card">
+        <img src="media/laptops.jpg" alt="Laptops">
+        <h3>💻 Laptops</h3>
+    </div>
+
+    <div class="tech-card">
+        <img src="media/smartphones.jpg" alt="Smartphones">
+        <h3>📱 Smartphones</h3>
+    </div>
+
+    <div class="tech-card">
+        <img src="media/ai.jpg" alt="Artificial Intelligence">
+        <h3>🤖 Artificial Intelligence</h3>
+    </div>
+
+    <div class="tech-card">
+        <img src="media/headphones.jpg" alt="Headphones">
+        <h3>🎧 Headphones</h3>
+    </div>
+
+</div>
+
+</section><!-- FOOTER --><footer>
+    <p>© 2026 BLUE CROWN | ALL RIGHTS RESERVED</p>
+</footer><!-- JAVASCRIPT --><script>
+
+let images = [
+    "media/football1.jpg",
+    "media/football2.jpg",
+    "media/football3.jpg",
+    "media/football4.jpg",
+    "media/football5.jpg"
+];
+
+let current = 0;
+
+function changeSlide(direction) {
+
+    current = (current + direction + images.length)
+    % images.length;
+
+    document.getElementById("slide").src =
+    images[current];
+
+    document.getElementById("counter").innerText =
+    (current + 1) + " / " + images.length;
+}
+
+// AUTO SLIDER
+
+setInterval(function() {
+    changeSlide(1);
+}, 4000);
+
+</script></body>
+</html>>
